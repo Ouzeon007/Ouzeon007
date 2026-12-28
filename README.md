@@ -6,19 +6,21 @@ Je conçois des API, des applications web et des applications mobiles, du modèl
 
 <img src="assets/t-projets.svg" alt="Projets" width="100%">
 
+<a href="https://play.google.com/store/apps/details?id=com.reviz.africa&hl=fr"><img src="assets/p-reviz.svg" alt="Reviz : application mobile des devoirs. On photographie la leçon, elle en fait un quiz. Projet d'équipe. Flutter, Riverpod, Django. Disponible sur Google Play" width="100%"></a>
+
+<img src="assets/p-genimi.svg" alt="Genimi : diagnostic scolaire et suivi des élèves, application parents et back-office, en équipe. React, Django REST, Tailwind CSS" width="100%">
+
+<img src="assets/p-kids.svg" alt="Genimi Kids : lettres, mots et nombres pour les petits, en français et en wolof. Flutter, Node.js, MongoDB" width="100%">
+
+<img src="assets/p-whatsapp.svg" alt="Bot WhatsApp : le parent envoie la photo de l'exercice, le bot la corrige et prépare la suite. Spring Boot, MongoDB, Next.js" width="100%">
+
+<img src="assets/p-crm.svg" alt="Automatisation CRM : les fiches clients se synchronisent plusieurs fois par jour. Python, API REST, Pipedrive" width="100%">
+
 <img src="assets/p-absences.svg" alt="Ges-Absences : gestion des absences pour un établissement supérieur. Spring Boot, React, PostgreSQL" width="100%">
-
-<a href="https://github.com/Ouzeon007/gestion_ecole221"><img src="assets/p-ecole.svg" alt="Gestion école 221 : étudiants, classes, cours et absences d'une école. ASP.NET Core 8, Entity Framework" width="100%"></a>
-
-<a href="https://github.com/Ouzeon007/Exam-flask"><img src="assets/p-boutique.svg" alt="Exam Flask : boutique en ligne avec connexion, recherche, panier et ajout d'images. Flask, SQLAlchemy" width="100%"></a>
-
-<a href="https://github.com/Ouzeon007/gestion_dette_php"><img src="assets/p-dette.svg" alt="Gestion dette : suivi des clients d'un commerce avec recherche par téléphone. Symfony 7, Doctrine, Tailwind CSS" width="100%"></a>
-
-<a href="https://github.com/Ouzeon007/Ges_location_ucad"><img src="assets/p-ucad.svg" alt="Location UCAD : pavillons, chambres et étudiants boursiers ou non. Java, MySQL" width="100%"></a>
 
 <img src="assets/t-stack.svg" alt="Technologies" width="100%">
 
-<img src="assets/stack.svg" alt="Java, Spring Boot, PHP, Symfony, C#, .NET, Python, Flask, React, Flutter, Dart, JavaScript, Tailwind CSS, PostgreSQL, MySQL, Docker, Git" width="100%">
+<img src="assets/stack.svg" alt="Java, Spring Boot, PHP, Symfony, C#, .NET, Python, Django, React, Flutter, Dart, Next.js, TypeScript, Tailwind CSS, PostgreSQL, MongoDB, MySQL, Docker, Git" width="100%">
 
 <img src="assets/t-contact.svg" alt="On en parle ?" width="100%">
 
