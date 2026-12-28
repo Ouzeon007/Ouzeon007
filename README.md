@@ -1,6 +1,6 @@
 <img src="assets/hero.svg" alt="Ousseynou Ndiaye, ingénieur logiciel à Dakar, Sénégal" width="100%">
 
-Je conçois des API, des applications web et des applications mobiles, du modèle de données jusqu'à l'interface. Étudiant à ISM Dakar, je suis ouvert aux **missions freelance** et aux **collaborations**.
+Je conçois des API, des applications web et des applications mobiles, du modèle de données jusqu'à l'interface. Titulaire d'une licence obtenue à ISM Dakar, je suis ouvert aux **missions freelance** et aux **collaborations**.
 
 <img src="assets/flux.svg" alt="Une requête part de l'interface, passe par l'API, lit la base de données, puis la réponse revient" width="100%">
 
