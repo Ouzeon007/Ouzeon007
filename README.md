@@ -10,7 +10,7 @@ Je conçois des API, des applications web et des applications mobiles, du modèl
 
 <img src="assets/p-genimi.svg" alt="Genimi : diagnostic scolaire et suivi des élèves, application parents et back-office, en équipe. React, Django REST, Tailwind CSS" width="100%">
 
-<img src="assets/p-kids.svg" alt="Genimi Kids : lettres, mots et nombres pour les petits, en français et en wolof. Flutter, Node.js, MongoDB" width="100%">
+<a href="https://play.google.com/store/apps/details?id=com.genimi.app&hl=fr"><img src="assets/p-kids.svg" alt="Genimi Kids : lettres, mots et nombres pour les petits, en français et en wolof. Flutter, Node.js, MongoDB. Disponible sur Google Play" width="100%"></a>
 
 <img src="assets/p-whatsapp.svg" alt="Bot WhatsApp : le parent envoie la photo de l'exercice, le bot la corrige et prépare la suite. Spring Boot, MongoDB, Next.js" width="100%">
 
